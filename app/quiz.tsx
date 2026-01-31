@@ -8,7 +8,7 @@ interface Question {
   id: number;
   type: string;
   question: string;
-  choices: Record<string, string>;
+  choices: Record<string, string | undefined>;
   answer: string | string[];
 }
 
